@@ -25,16 +25,59 @@
 
 # 미연시 모드 UI
 
+## 이벤트 기획에서 스크립트 양식
+
+# 또는 ##은 Next를 누르거나 Auto/Skip Mode가 아니면 다음 줄로 넘어가지 않음.
+
+나머진 자기 할 꺼 실행하고 바로 다음 단계로 넘어감.
+```
+# "어쩌구 저쩌구" // 서술부분 기본 단위, 앞에 #가 붙어있음
+## "캐릭터 이름" "어쩌구 저쩌구" // 대사부분 기본 단위 앞에 ##, 다음에 대사를 말하는 캐릭터 이름, 그 다음 대사가 있음
+Load Character "Assets/Sprites/..." -center // 캐릭터 스프라이트 로딩 양식, Load Character + 경로 + 캐릭터 스프라이트 위치
+Unload Character -center // 캐릭터 스프라이트 없애는 양식, Unload Character + Unload 하려는 캐릭터 위치
+Load Background "Assets/Background/..." // 배경 로드. Load Background + 경로
+Play Music "Assets/BGM/..." -r// BGM 재생 시작. Play Music + 경로 + 반복 조건(-r이면 반복, 아니면 한번 재생)
+Stop Music // 현재 플레이중인 BGM 재생 정지.
+Load CG "Assets/CG/..." // CG 로드. Load CG + 경로
+Unload CG // 현 CG언로드
+VFX Camerashake // 카메라 흔들기 VFX
+VFX Load Sprite -w -h // VFX Sprite를 -w 와 -h위치에 로드
+VFX Unload Sprite // 화면에 있는 VFX Sprite을 언로드
+VFX Sound "Assets/VFX/..." // VFX용 소리 플레이(BGM과 달리 실행후 해당 VFX소리가 재생 완료 될 때까지 다음 단계로 안 넘어감)
+Load Minigame "어쩌구 저쩌구" // 미니게임 로드. Load Minigame + 미니게임 종류
+Load Video // 영상 재생. 이것도 재생 완료 될 때까지 다음 단계로 안 넘어감.
+
+이 말고도 또 추가될 가능성 높음.
+
+```
+
 ## 기본 설명
 
 크게 "대사부분" 과 "서술부분"으로 나뉘게 된다. 대사부분은 어떠한 캐릭터가 어떤 대사를 말하는 부분에 해당하고, 서술부분은 그냥 일반적 서술에 해당한다.
 
-<details><summary>대사부분 예시</summary><p>
+### 대사 부분
+
+<details><summary>대사부분 예시(클릭해서 열기)</summary><p>
 ![슬라이드1](uploads/3a14780c9f8c8aecd5f41695eaaf4703/슬라이드1.PNG)
 
 ![슬라이드5](uploads/8808c0bc33253d7b460bf15505a4bf3e/슬라이드5.PNG)
 </p></details>
-<details><summary>서술부분 예시:</summary><p>
+
+대사부분은 예시와 같이 스크립트에서 지정된 텍스트만큼이 표시된다.
+
+이때 대사부분의 경우 화면에 여러 캐릭터가 동시에 나와있을 수 있다. 이 경우 현재 대사를 말하고 있는 캐릭터의 스프라이트가 밝게, 나머진 어둡게 처리되야 한다. 만약 대사를 말하는게 주인공이면 나머지 모든 캐릭터들은 어둡게 처리된다.
+
+반면 아무 캐릭터 스프라이트도 안 띄워진 상태에서 대사만 나오는 경우도 있다.
+
+<details><summary>예시(클릭해서 열기)</summary><p>
+![슬라이드8](uploads/f46b9f83fdebced58714ed47f4a82bf1/슬라이드8.PNG)
+
+![슬라이드9](uploads/47f490af8b472260242d98b0604f64ba/슬라이드9.PNG)
+</p></details>
+
+### 서술 부분
+
+<details><summary>서술부분 예시(클릭해서 열기)</summary><p>
 ![슬라이드2](uploads/af6a11a23a600ba3b02463d58905252a/슬라이드2.PNG)
 
 ![슬라이드3](uploads/dceea82b006a7f197d4defadedf23e9a/슬라이드3.PNG)
@@ -42,16 +85,14 @@
 ![슬라이드4](uploads/6924f66d4a08cd551b4fcf0e08c724a7/슬라이드4.PNG)
 </p></details>
 
+이때 서술부분은 위에 예시와 같이 Next 클릭 시 스크립트에서 지정된 만큼 씩 추가로 표시되며 제일 최신 문장 옆에는 화살표 2개가 표시된다.
 
-![슬라이드6](uploads/e0d6830735c433e781df73f8457e25eb/슬라이드6.PNG)
-
-![슬라이드7](uploads/4529e3b1be874a4f35cbab05fecd5f7b/슬라이드7.PNG)
-
-![슬라이드8](uploads/f46b9f83fdebced58714ed47f4a82bf1/슬라이드8.PNG)
-
-![슬라이드9](uploads/47f490af8b472260242d98b0604f64ba/슬라이드9.PNG)
-
+<details><summary>선택지 표시 예시(클릭해서 열기)</summary><p>
 ![슬라이드10](uploads/3a382b7405761fc58f62152306ac017c/슬라이드10.PNG)
+</p></details>
 
-자명하다 생각함. 설명 필요 시 기획자 문의.
+## VFX
 
+그외 미연시 모드에선 여러가지 VFX효과들이 있다. 예를 들어 특정한 타이밍에 어떤 사운드 리소스를 재생 시작/정지 한다던지, 언제 대사를 위한 캐릭터 스프라이트들을 띄우는지, 카메라를 흔든다던지, 기타등등의 효과들이 있어야 한다.
+
+이를 위한 기획에서 이런 VFX들을 스크립트에 명시할 것이며, 기본적 양식은 위에 이미 설명 되있다.
