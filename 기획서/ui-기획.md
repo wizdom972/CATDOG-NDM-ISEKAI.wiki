@@ -25,16 +25,23 @@
 
 # 미연시 모드 UI
 
+## 기본 설명
 
+크게 "대사부분" 과 "서술부분"으로 나뉘게 된다. 대사부분은 어떠한 캐릭터가 어떤 대사를 말하는 부분에 해당하고, 서술부분은 그냥 일반적 서술에 해당한다.
+
+<details><summary>대사부분 예시</summary><p>
 ![슬라이드1](uploads/3a14780c9f8c8aecd5f41695eaaf4703/슬라이드1.PNG)
 
+![슬라이드5](uploads/8808c0bc33253d7b460bf15505a4bf3e/슬라이드5.PNG)
+</p></details>
+<details><summary>서술부분 예시:</summary><p>
 ![슬라이드2](uploads/af6a11a23a600ba3b02463d58905252a/슬라이드2.PNG)
 
 ![슬라이드3](uploads/dceea82b006a7f197d4defadedf23e9a/슬라이드3.PNG)
 
 ![슬라이드4](uploads/6924f66d4a08cd551b4fcf0e08c724a7/슬라이드4.PNG)
+</p></details>
 
-![슬라이드5](uploads/8808c0bc33253d7b460bf15505a4bf3e/슬라이드5.PNG)
 
 ![슬라이드6](uploads/e0d6830735c433e781df73f8457e25eb/슬라이드6.PNG)
 
