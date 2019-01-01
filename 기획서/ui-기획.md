@@ -32,7 +32,7 @@
 나머진 자기 할 꺼 실행하고 바로 다음 단계로 넘어감.
 ```
 # "어쩌구 저쩌구" // 서술부분 기본 단위, 앞에 #가 붙어있음
-## "캐릭터 이름" "어쩌구 저쩌구" // 대사부분 기본 단위 앞에 ##, 다음에 대사를 말하는 캐릭터 이름, 그 다음 대사가 있음
+## "캐릭터 이름" "어쩌구 저쩌구" -center // 대사부분 기본 단위 앞에 ## + 표시될 캐릭터 이름 + 대사 + 만약 캐릭터 스프라이트가 있다면 밝게 표시될 캐릭터 스프라이트의 위치.
 Load Character "Assets/Sprites/..." -center // 캐릭터 스프라이트 로딩 양식, Load Character + 경로 + 캐릭터 스프라이트 위치
 Unload Character -center // 캐릭터 스프라이트 없애는 양식, Unload Character + Unload 하려는 캐릭터 위치
 Load Background "Assets/Background/..." // 배경 로드. Load Background + 경로
