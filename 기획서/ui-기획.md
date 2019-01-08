@@ -46,8 +46,6 @@ VFX Camerashake // 카메라 흔들기 VFX
 VFX Load Sprite "Assets/VFX/..." -w -h // VFX Sprite + 경로를 -w 와 -h위치에 로드
 VFX Unload Sprite // 화면에 있는 VFX Sprite을 언로드
 VFX Sound "Assets/VFX/..." // VFX용 소리 플레이(BGM과 달리 실행후 해당 VFX소리가 재생 완료 될 때까지 다음 단계로 안 넘어감)
-VFX Transition // 화면 전환용 효과
-VFX Pause -n // n 밀리초 동안 일시 정지.
 Load Minigame "어쩌구 저쩌구" // 미니게임 로드. Load Minigame + 미니게임 종류
 Load Video "Assets\Video\..." // 영상 재생. 이것도 재생 완료 될 때까지 다음 단계로 안 넘어감.
 Choice // 선택지 - 선택지 표시, 선택지 갯수에는 제한이 없음. 다음 줄부터 -- 이 앞에 오면 선택지, -# 이 오면 선택지 종료
@@ -55,6 +53,8 @@ Choice // 선택지 - 선택지 표시, 선택지 갯수에는 제한이 없음.
 -- "선택지 2" -asdf () // () 안에 변화의 형식이 적혀있음. 예시로 (+x) 가 있으면 음식 생산량 = 음식 생산량 + x 이렇게 읽으면 됨
 -- "선택지 3" -asdf () 
 -#
+VFX Transition // 화면 전환용 효과
+VFX Pause -n // n 밀리초 동안 일시 정지.
 
 모든 스크립트 명령 앞에 --n이 붙으면 바로 전 선택지에서 선택한게 그 숫자일때만 실행. 
 ex. 
