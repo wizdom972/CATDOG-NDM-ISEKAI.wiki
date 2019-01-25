@@ -71,15 +71,19 @@ ex.
 
 VFX Camerashake : ↑←↓→
 
-VFX Load Sprite "VFX\Sprite\..." -w -h : sprite크기 그대로 load, 만약 움짤이라면 1번 재생을 완료후에 다음 라인을 실행, 움짤 아닐 경우랑 움짤일 경우에 둘다 맨 마지막 장면에서 Unload될때까지 Sprite는 화면에 계속 표시됨.
+VFX Load Sprite "VFX\Sprite\..." -w -h : sprite크기 그대로 load, 만약 움짤이라면 1번 만 재생함, 움짤 아닐 경우랑 움짤일 경우에 둘다 맨 마지막 장면에서 Unload될때까지 Sprite는 화면에 계속 표시됨. Sprite가 Unload되기 전까지 UI가 없어짐. 움짤일 경우 재생을 시작함과 동시 다음 줄로 바로 넘어가서 실행함.
 
-VFX Unload Sprite : 화면에 있는 VFX Sprite을 언로드
+VFX Unload Sprite : 화면에 있는 VFX Sprite을 언로드, 페이드 아웃 형식으로 unload됨.
 
 VFX Sound "VFX\Sound\..." : VFX용 소리 플레이, BGM과 달리 실행후 해당 VFX소리가 재생 완료 될 때까지 다음 단계로 안 넘어감
 
 VFX Transition : 페이드아웃, 페이드 인
 
-VFX Pause -n // n 밀리초 동안 일시 정지 한 후에 다음줄로 넘어감.
+VFX Pause -n : n 밀리초 동안 일시 정지 한 후에 다음줄로 넘어감.
+
+Load Character/Background/CG : 이거 셋다 Load 할때 페이드 인 해줬으면 좋겠음.
+
+Load CG: UI 없어짐, CG를 플레이어가 잘 볼수 있게 1~2초 동안 CG를 잘 보여줌.
 
 ## 기본 설명
 
