@@ -75,7 +75,6 @@ VFX Unload Sprite : 화면에 있는 VFX Sprite을 언로드
 VFX Sound "VFX\Sound\..." : VFX용 소리 플레이, BGM과 달리 실행후 해당 VFX소리가 재생 완료 될 때까지 다음 단계로 안 넘어감
 VFX Transition : 페이드아웃, 페이드 인
 VFX Pause -n // n 밀리초 동안 일시 정지 한 후에 다음줄로 넘어감.
-```
 
 ## 기본 설명
 
