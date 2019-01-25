@@ -71,7 +71,9 @@ ex.
 
 VFX Camerashake : ↑←↓→
 
-VFX Load Sprite "VFX\Sprite\..." -w -h : sprite크기 그대로 load, 만약 움짤이라면 1번 만 재생, 재생 완료될 때까지 UI없어짐(움짤 아닐 경우엔 UI남아있음), 움짤 아닐 경우랑 움짤일 경우에 둘다 맨 마지막 장면에서 Unload될때까지 Sprite는 화면에 계속 표시됨. 움짤일 경우 재생을 시작함과 동시 다음 줄로 바로 넘어가서 실행함. 
+VFX Load Sprite "VFX\Sprite\..." -w -h : sprite크기 그대로 load,
+* 움짤일 경우 첨부터 끝까지 1번만 재생, 이때 재생 완료될 때까지 UI가 사라짐. 재생 시작과 함께 다음 줄 실행. 페이드 인 효과 없음. 재생 완료후 Unload될때까지 마지막 프레임에 머물러 있음.
+* 움짤이 아닐 경우 페이드 인 하는 동안만 UI 없어짐, 그 이후 Unload될때까지 멈춰있음.
 
 VFX Unload Sprite : 화면에 있는 VFX Sprite을 언로드, 페이드 아웃 형식으로 unload됨.
 
