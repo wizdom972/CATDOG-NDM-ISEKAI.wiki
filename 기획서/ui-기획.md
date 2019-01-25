@@ -70,10 +70,15 @@ ex.
 ## VFX 효과 상세 명세
 
 VFX Camerashake : ↑←↓→
+
 VFX Load Sprite "VFX\Sprite\..." -w -h : sprite크기 그대로 load, 만약 움짤이라면 1번 재생을 완료후에 다음 라인을 실행, 움짤 아닐 경우랑 움짤일 경우에 둘다 맨 마지막 장면에서 Unload될때까지 Sprite는 화면에 계속 표시됨.
+
 VFX Unload Sprite : 화면에 있는 VFX Sprite을 언로드
+
 VFX Sound "VFX\Sound\..." : VFX용 소리 플레이, BGM과 달리 실행후 해당 VFX소리가 재생 완료 될 때까지 다음 단계로 안 넘어감
+
 VFX Transition : 페이드아웃, 페이드 인
+
 VFX Pause -n // n 밀리초 동안 일시 정지 한 후에 다음줄로 넘어감.
 
 ## 기본 설명
