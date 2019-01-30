@@ -43,7 +43,7 @@ Stop Music // 현재 플레이중인 BGM 재생 정지.
 Load CG "Assets/CG/..." // CG 로드. Load CG + 경로
 Unload CG // 현 CG언로드
 VFX Camerashake // 카메라 흔들기 VFX
-VFX Load Sprite "Assets/VFX/..." -w -h // VFX Sprite + 경로를 -w 와 -h위치에 로드
+VFX Load Sprite "Assets/VFX/..." -w -h -play// VFX Sprite + 경로를 -w 와 -h위치에 로드, 만약 -play가 있으면 움짤이란 뜻, 없으면 움짤 아님
 VFX Unload Sprite // 화면에 있는 VFX Sprite을 언로드
 VFX Sound "Assets/VFX/..." // VFX용 소리 플레이(BGM과 달리 실행후 해당 VFX소리가 재생 완료 될 때까지 다음 단계로 안 넘어감)
 Load Minigame "어쩌구 저쩌구" // 미니게임 로드. Load Minigame + 미니게임 종류
