@@ -15,4 +15,3 @@
 * [리소스](리소스)
 * 발표자료 링크 : ppt 파일이나 영상을 링크해주세요.
 [중간](https://git.kucatdog.net) / [최종](https://git.kucatdog.net)
-Welcome to the CATDOG-NDM-ISEKAI wiki!
